@@ -1,1 +1,5 @@
-Welcome to the nu wiki!
+The official source for Nu information is "Programming Nu":http://programming.nu.
+
+I also regularly post about Nu status and applications on my blog at "blog.neontology.com":http://blog.neontology.com.
+
+We also have a "Google group with a mailing list":http://groups.google.com/group/programming-nu/topics.
