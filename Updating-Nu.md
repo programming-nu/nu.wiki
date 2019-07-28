@@ -1,5 +1,3 @@
-# Updating Nu
-
 ## Goals
 
 ### Useful existing features of Nu:
