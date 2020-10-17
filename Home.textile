@@ -1,3 +1,1 @@
 The official source for Nu information is "Programming Nu":http://programming.nu.
-
-We also have a "Google group with a mailing list":http://groups.google.com/group/programming-nu/topics.
